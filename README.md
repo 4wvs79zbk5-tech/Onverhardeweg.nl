@@ -5,20 +5,17 @@
 ```
 / (root)
 ├── index.html
-├── interimmanagement.html
-├── advies.html
-├── projectleiding.html
-├── procesbegeleiding.html
 ├── style.css
-└── images/
-    ├── portret-hoofd.jpg
-    ├── portret-in-actie.jpg
-    ├── sfeerbeeld-werkplek.jpg
-    └── logo-onverhardeweg.png
+├── interim/index.html
+├── advies/index.html
+├── projectleiding/index.html
+├── procesbegeleiding/index.html
+├── over-jouko/index.html
+└── contact/index.html
 ```
 
 **Belangrijk:**
-- De map met de foto's moet exact `images` heten (kleine letters) — zo heten de bestanden in de HTML.
-- De favicon-bestanden (`apple-icon-*.png`, `android-icon-192x192.png`, `favicon-*.png`, `ms-icon-144x144.png`, `manifest.json`) horen **los in de root** te staan (niet in `images/`) — de tags in elke pagina verwijzen naar `/bestandsnaam.png`. Zodra je deze bestanden aanlevert, in de root plaatsen.
-- Vervang de 3 placeholder-foto's en het logo in `images/` later gewoon door de definitieve bestanden met dezelfde naam — er hoeft niets in de HTML aangepast te worden.
-- Upload alles in deze structuur naar je hostingpartij of naar de root van je GitHub Pages-repository.
+- Elke pagina (behalve de homepage) staat nu in zijn eigen map als `index.html`, zodat de URL geen `.html` toont (bv. `jouwsite.nl/interim/`).
+- Afbeeldingen (logo, hero-foto, portretfoto) worden geladen vanaf de live GitHub Pages-URL (`https://4wvs79zbk5-tech.github.io/Onverhardeweg.nl/images/...`) — dit is tijdelijk; vervang deze URL's later door de definitieve paden op Mijn.host.
+- De favicon-bestanden horen los in de root te staan.
+- Upload alles in deze structuur naar de root van je hostingpartij of GitHub Pages-repository.
